@@ -1,0 +1,99 @@
+README.md
+
+Homework — Group Generation System
+
+Project Overview
+
+This homework requires students to write a program to set up a system that can be used to separate students into groups. This system should ensure that no pair of students appears in the same group more than once across all rounds.
+Students will learn and practice how to use nested loops and conditionals through this homework.
+This system should perform the following 4 tasks:
+1. Ask users to enter 20 student names and check whether the number of students is correct.
+
+2. Randomly divide the students into five groups of four for the first round.
+
+3. Ask users whether they want to continue or end the program. If users enter “y” for yes, make the program continue to generate a new round of grouping. If users enter “n” for no, stop the program and print "Program ended.”
+
+4. Generate up to five rounds of grouping without repeating any pair of students.
+
+
+
+Learning Outcomes
+By completing this homework, students will be able to:
+
+Use nested loops to process nested lists.
+Understand how inner and outer loops work together.
+Use indices to access elements in a two-dimensional list.
+Use the modulo operator to calculate indices. 
+Understand when and how to use while loops and conditionals.
+Practice defining and calling functions
+Understand how to organize functions and use the main function.
+
+
+Homework Materials
+Homework_Instructions.pdf
+Homework_starter.py
+Homework_Solution.py
+
+
+How to Run the Code
+1. Download Homework_starter.py and open it in Thonny.
+
+2. Download the Homework_Instructions.pdf from Moodle.
+
+3. Read the Homework_Instructions.pdf carefully and finish writing the code.
+
+4. Run the code and enter 20 student names separated by commas and spacse.
+
+5. Enter y to generate the next round or n to end the program.
+
+6. The program allows a maximum of five rounds.
+
+
+
+
+
+In-Class Activity — Movie Ticket Pricing System
+Activity Overview
+This activity asks students to calculate movie ticket prices based on different discount conditions. 
+Students are required to make a plan and write a program independently, which determines how much money people should pay after asking them to enter the regular ticket price, their age, height, and whether they qualify for a disability discount.
+In the process of doing this activity, students will learn and practice how to set the order of conditional statements and how to write specific conditions. This activity also involves 2 small tasks to help students address their misconceptions. 
+For task 1, students are given some code examples including different use of == and  =, different use of and and or, difference between / and //. They are required to determine whether the use is correct and correct any mistakes. 
+For task 2, students are given a special example of someone who satisfies two conditions. 
+They are asked to think about the order and priority of conditions, explaining why only one branch can execute and why the order of conditions is important in deciding the ticket price.
+
+
+
+
+Learning Goals
+Use if, elif, and else statements correctly.
+Distinguish between assignment (=) and comparison (==).
+Understand the difference between and and or.
+Confusing the true division operator (/) and the floor division operator (//).
+Understand how the order of conditions affects program results.
+Identify and correct common mistakes in conditional statements.
+
+
+Mistakes and Misconceptions
+This activity addresses the following common mistakes:
+Confusing if and elif.
+Not understanding the order of conditions.
+Confusing the assignment operator (=) and the equality operator (==).
+Confusing the assignment operator (/) and the equality operator (//).
+Using incorrect comparison operators.
+Confusing and and or.
+Not considering situations where multiple conditions are true.
+
+
+Activity Materials
+Student_Handout.pdf
+Activity_Instructor_Guide.pdf
+Activity_starter.py
+ Activity_Solution.py
+
+
+How to Run the Code
+
+Download Activity_starter.py and open it in Thonny.
+Finish the code according to Student_Handout.
+Run the code in Python.
+Enter the regular ticket price, age, height, and disability discount eligibility.
