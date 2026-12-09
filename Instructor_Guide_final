@@ -1,0 +1,136 @@
+Instructor Guide
+1. Activity Overview
+The main exercise of this activity asks students to discuss and write a program that can determine how much people should pay for movie tickets based on discount rules and customers' information.
+This activity aims to help students understand conditional statements, Boolean expressions, and the order of conditions.
+The activity includes individual coding, peer discussion, and class discussion.
+
+2. Learning Goals
+By completing this activity, students will be able to:
+-	Use if, elif, and else statements correctly.
+-	Distinguish between assignment (=) and comparison (==).
+-	Explain the difference between “and” and “or”.
+-	Distinguish between / and //.
+-	Predict and explain how the order of conditions affects program results.
+-	Identify and correct common mistakes in conditional statements.
+
+3. Mistakes and Misconceptions
+This activity mainly addresses 2 common mistakes:
+-	Confusing the assignment operator (=) and the equality operator (==).
+-	Incorrectly believe that the order of conditions in an if-elif-else structure does not affect the final result.
+This activity also help students address the following misunderstandings:
+-	Confusing the assignment operator (/) and the equality operator (//).
+-	Confusing and and or.
+-	Not considering situations where multiple conditions are true.
+
+4. Materials List
+-	Activity_starter.py
+-	Activity_Solution.py (for the instructor)
+-	Student Handout
+
+5. Step-by-Step Instructor Guide
+Step 1: Introduce the Problem
+At the beginning of the activity, the instructor hands out the Student Handout. Then, introduce the activity requirements and discount rules.
+
+Step 2: Individual Planning and Coding
+Ask students to download Activity_starter.py from Moodle and open it in Thonny. Remind students to write a short plan before writing their own code.
+Observe whether any students are stuck. Talk with them to understand their current plans and help them clarify their thoughts without directly giving them the answers.
+Give students around 10 minutes in total to finish their own code independently.
+
+Step 3: Peer Discussion and Solution Comparison
+Ask students to discuss their code with their neighbors and explore different possible solutions.
+Then, show the example solution using Activity_Solution.py. Encourage students to share their different solutions.
+Check whether any students have questions about this exercise and answer them.
+
+Step 4: Task 1 — Identify and Correct Mistakes
+Give students around 8 minutes to finish the five exercises in Task 1. Then, give them an additional 2 minutes to discuss their answers with their neighbors.
+Finally, show the correct answers and explain the differences between the operators.
+Focus on whether students understand the following points:
+-	= vs. ==
+-	and vs. or
+-	/ vs. //
+-	Integer vs. float
+
+Step 5: Task 2 — Discuss the Order of Conditions
+Ask students to discuss the given example in the Student Handout, in which a customer qualifies for more than one discount at the same time.
+Ask students to predict the final ticket price when the conditions appear in different orders.
+Encourage students to explain why changing the order of conditions in an if-elif-else structure can produce different results.
+Step 6: Wrap-up and Review
+Summarize the main points of this activity. Emphasize the importance of the order of conditions and the correct logic of the code.
+Remind students that code can run without errors but still produce incorrect results if its logic is incorrect.
+
+6. Expected Responses and Misconception Analysis
+Task 1 — Q1
+Expected correct response:
+Wrong. Correction: if age == 6:
+Students' possible incorrect response:
+The original statement is correct.
+Misconception revealed:
+Confusing assignment and comparison. The = operator is used to assign a value to a variable, while the == operator is used to compare two values.
+
+Task 1 — Q2
+Expected correct response:
+Wrong. Correction: ticket_price = regular_price
+Students' possible incorrect response:
+The original statement is correct.
+Misconception revealed:
+Confusing assignment and comparison. Students may not understand that == compares two values instead of assigning a value to a variable.
+
+Task 1 — Q3
+Expected correct response:
+Condition A.
+Students' possible incorrect response:
+Condition B.
+Misconception revealed:
+Misunderstanding Boolean operators. The and operator requires both conditions to be true, while the or operator requires at least one condition to be true.
+In this exercise, customers who meet either the age requirement or the height requirement can get tickets for free.
+
+Task 1 — Q4
+Expected correct response:
+Expressions C and E are equivalent. Expressions D and F both use floor division, but their resulting data types may be different.
+Students' possible incorrect response:
+Expressions C, D, E, and F are all equivalent.
+Misconception revealed:
+Misunderstanding division operators. The / operator performs true division and returns a float. The // operator performs floor division, rounding the quotient down to the nearest integer value. Its result can be an integer or a float, depending on the data types of the operands.
+
+Task 1 — Q5
+Expected correct response:
+When regular_price = 12:
+C: 6.0 (float)
+D: 6 (integer)
+E: 6.0 (float)
+F: 6.0 (float)
+When regular_price = 18.5:
+C: 9.25 (float)
+D: 9.0 (float)
+E: 9.25 (float)
+F: 9.0 (float)
+Students' possible incorrect response:
+All results are integers, or all four expressions produce the same result.
+Misconception revealed:
+Misunderstanding data types and how different division operators affect numerical results.
+
+Task 2 — Q1
+Expected correct response:
+The final ticket price should be $0.
+Students' possible incorrect response:
+The final ticket price should be $6.
+Misconception revealed:
+Students may not understand which discount should have priority when a customer qualifies for multiple discounts.
+
+Task 2 — Q2
+Expected correct response:
+The final ticket price would be $6 if the disability discount condition appeared before the age condition.
+Students' possible incorrect response:
+The final ticket price would still be $0.
+Misconception revealed:
+Students may incorrectly believe that the order of conditionals will not affect the results. 
+Task 2 — Q3
+Expected correct response:
+In an if-elif-else structure, Python executes only the first branch whose condition is true. Therefore, changing the order of conditions can change the final result when multiple conditions are true.
+Students' possible incorrect response:
+The order of conditions does not matter as long as all the conditions are included.
+Misconception revealed:
+Misunderstanding the execution order and logic of conditional statements.
+
+7. Example Solution
+The example solution for the main coding exercise is provided in Activity_Solution.py. The instructor should introduce the solution after students have completed their own code and discussed it with their peers.
