@@ -1,0 +1,66 @@
+Student Handout
+Main Exercise: Movie Ticket Price
+You are required to write a program to calculate the correct movie ticket price based on different discount conditions.
+The discount rules are as follows:
+-	Rule 1: People who are 6 years old or younger can get tickets for free.
+-	Rule 2: People who are 1.2 meters tall or shorter can get tickets for free.
+-	Rule 3: People who qualify for a disability discount can get 50% off.
+-	Customers who do not qualify for any discount must pay the regular ticket price.
+-	If a customer qualifies for more than one discount, apply the largest discount.
+Open the Activity_starter.py file in Moodle and complete the code independently.
+Remember to write a short plan before you start coding.
+After finishing your code, discuss your solution with your neighbors. Consider whether there is more than one possible solution and whether there are any differences between your code and your neighbors' code.
+
+Example Output:
+Enter the regular price of the movie ticket: 12
+Enter your age (years): 20
+Enter your height (meters): 1.65
+Do you qualify for a disability discount? (y/n): y
+You should pay $ 6.0 for the movie ticket
+
+
+Task 1: Identify and Correct Mistakes
+Determine whether the following statements are correct for their intended purposes. Correct them if necessary.
+(1) Check whether the customer's age is equal to 6.
+if age = 6:
+Answer:
+
+(2) Assign the regular ticket price to the variable ticket_price.
+ticket_price == regular_price
+Answer:
+
+(3) Choose the condition that matches the free-ticket rules and explain the difference between conditions A and B.
+A. if age <= 6 or height <= 1.2:
+B. if age <= 6 and height <= 1.2:
+Answer:
+
+
+(4) Are expressions C, D, E, and F equivalent? If not, explain their differences. Consider both the numerical results and the data types.
+C. ticket_price = regular_price / 2
+D. ticket_price = regular_price // 2
+E. ticket_price = regular_price / 2.0
+F. ticket_price = regular_price // 2.0
+Answer:
+
+
+(5) Based on Question 4, determine the value of ticket_price for expressions C, D, E, and F when regular_price is 12 (an integer) and 18.5 (a float), respectively.
+When regular_price = 12:
+C: __________
+D: __________
+E: __________
+F: __________
+When regular_price = 18.5:
+C: __________
+D: __________
+E: __________
+F: __________
+
+Task 2: Think About the Order of Conditions and Explain
+A customer is 6 years old and qualifies for a disability discount. The regular ticket price is $12.
+Discuss the following questions with your neighbors.
+(1) What should the final ticket price be?
+
+(2) What would happen if the disability discount condition appeared before the age condition in an if-elif-else structure?
+
+
+(3) Explain why the order of conditions matters in this example.
