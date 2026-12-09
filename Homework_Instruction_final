@@ -1,0 +1,130 @@
+Designed Homework Assignment 
+Due: As listed on course schedule
+Note: Homework Assignment  must be completed individually.
+
+Objective
+The theme of this homework is a Group Generation System.
+In this homework, we are going to learn how to use nested loops and conditionals to solve a real-world problem. You are required to write a program to set up a system that can be used to divide students into groups.
+The system should generate up to five rounds of grouping without repeating any pair of students across rounds.
+
+Learning outcomes and alignment
+By completing this homework, students will be able to:
+-	Use nested loops to process nested lists.
+-	Explain how inner and outer loops work together.
+-	Use indices to access elements in a two-dimensional list.
+-	Use the modulo operator to calculate indices.
+-	Use while loops and conditionals appropriately to control the program flow.
+-	Define and call functions appropriately.
+-	Organize functions using the main function.
+
+Student instructions
+For this homework, you need to complete the following six tasks. Read all the instructions and expected printouts before you start your work.
+Task 1: Check the Input
+Ask the user to enter 20 student names with the following prompt:
+"Enter 20 names of students: "
+The names should be separated by commas and spaces.
+If the number of names is not equal to 20, print the message "There are not 20 names! Try again!" and ask the user to enter the names again.
+If the number of names is correct, print the message "There are 20 names! Correct!" and proceed to the next task.
+
+Task 2: Generate the First Random Grouping
+Randomly divide the 20 students into five groups of four.
+Store the result in a nested list called first_round. This list will be used to generate additional rounds of grouping.
+Use the print_groups() function described in Task 4 to display the first round.
+
+Task 3: Generate Additional Rounds
+Complete the function generate_groups(first_round, round_num) to generate additional rounds of grouping.
+Each round must meet the following requirements:
+There must be five groups of four students.
+Each student must appear exactly once in each round.
+No pair of students can be in the same group more than once across all rounds.
+The program must support five rounds of grouping, including the first round.
+Return the new grouping as a nested list.
+Hint:
+Imagine the first round of grouping as a two-dimensional list with five rows and four columns. Each student in each group can be accessed by using nested loops.
+You can shift the students in each column by different numbers of rows to generate a new round of grouping without repeating any pair of students across rounds. Use the modulo operator (%) to keep the row indices between 0 and 4.
+You may also use other solutions to meet the requirements.
+
+Task 4: Display the Grouping Results
+Complete the function print_groups(groups, round_num) to display the grouping results.
+The function should display the round number, group numbers, and the names of the students in each group.
+Follow the format shown in the expected printouts.
+
+Task 5: Continue or End the Program
+After displaying each round, ask the user whether they want to continue:
+"Continue? (y/n): "
+If the user enters "y", generate and display the next round of grouping.
+If the user enters "n", print "Program ended." and end the program.
+If the user asks to continue after five rounds have been generated, print "Error! There is no new grouping!" and end the program.
+
+Task 6: Complete the Main Function
+Complete the main() function to organize the program and call the functions when needed.
+Make sure the program runs correctly from start to finish and produces results consistent with the expected printouts.
+
+
+Expected printouts
+Since the first round is randomly generated, your grouping results may be different from the examples below.
+
+The following three examples demonstrate the expected behavior of the program.
+The first example is below (when there are not 20 names):
+’’’’
+Enter 20 names of students:Brianna, Clara, Daphne, Elena, Freya, Gloria, Hazel, Iris, Jade, Kai, Leo, Miles, Nathan, Owen, Parker, Quinn, Rowan, Silas, Tobias
+There are not 20 names! Try again!
+Enter 20 names of students
+
+’’’’
+The second example is below:
+
+’’’’
+Enter 20 names of students: Aurora, Brianna, Clara, Daphne, Elena, Freya, Gloria, Hazel, Iris, Jade, Kai, Leo, Miles, Nathan, Owen, Parker, Quinn, Rowan, Silas, Tobias
+There are 20 names! Correct!
+Round 1 grouping is:
+Group 1 : ['Kai', 'Aurora', 'Daphne', 'Parker']
+Group 2 : ['Brianna', 'Gloria', 'Leo', 'Clara']
+Group 3 : ['Silas', 'Hazel', 'Jade', 'Iris']
+Group 4 : ['Miles', 'Nathan', 'Tobias', 'Freya']
+Group 5 : ['Elena', 'Rowan', 'Owen', 'Quinn']
+Continue? (y/n): y
+Round 2 grouping is:
+Group 1 : ['Kai', 'Gloria', 'Jade', 'Freya']
+Group 2 : ['Brianna', 'Hazel', 'Tobias', 'Quinn']
+Group 3 : ['Silas', 'Nathan', 'Owen', 'Parker']
+Group 4 : ['Miles', 'Rowan', 'Daphne', 'Clara']
+Group 5 : ['Elena', 'Aurora', 'Leo', 'Iris']
+Continue? (y/n): y
+Round 3 grouping is:
+Group 1 : ['Kai', 'Hazel', 'Owen', 'Clara']
+Group 2 : ['Brianna', 'Nathan', 'Daphne', 'Iris']
+Group 3 : ['Silas', 'Rowan', 'Leo', 'Freya']
+Group 4 : ['Miles', 'Aurora', 'Jade', 'Quinn']
+Group 5 : ['Elena', 'Gloria', 'Tobias', 'Parker']
+Continue? (y/n): y
+Round 4 grouping is:
+Group 1 : ['Kai', 'Nathan', 'Leo', 'Quinn']
+Group 2 : ['Brianna', 'Rowan', 'Jade', 'Parker']
+Group 3 : ['Silas', 'Aurora', 'Tobias', 'Clara']
+Group 4 : ['Miles', 'Gloria', 'Owen', 'Iris']
+Group 5 : ['Elena', 'Hazel', 'Daphne', 'Freya']
+Continue? (y/n): y
+Round 5 grouping is:
+Group 1 : ['Kai', 'Rowan', 'Tobias', 'Iris']
+Group 2 : ['Brianna', 'Aurora', 'Owen', 'Freya']
+Group 3 : ['Silas', 'Gloria', 'Daphne', 'Quinn']
+Group 4 : ['Miles', 'Hazel', 'Leo', 'Parker']
+Group 5 : ['Elena', 'Nathan', 'Jade', 'Clara']
+Continue? (y/n): y
+Error! There is no new grouping!
+’’’’
+
+The third example is below:
+’’’’
+Enter 20 names of students: Aurora, Brianna, Clara, Daphne, Elena, Freya, Gloria, Hazel, Iris, Jade, Kai, Leo, Miles, Nathan, Owen, Parker, Quinn, Rowan, Silas, Tobias
+There are 20 names! Correct!
+Round 1 grouping is:
+Group 1 : ['Rowan', 'Hazel', 'Freya', 'Aurora']
+Group 2 : ['Silas', 'Clara', 'Owen', 'Quinn']
+Group 3 : ['Elena', 'Gloria', 'Jade', 'Iris']
+Group 4 : ['Tobias', 'Nathan', 'Daphne', 'Kai']
+Group 5 : ['Leo', 'Parker', 'Miles', 'Brianna']
+Continue? (y/n): n
+Program ended.
+’’’’
